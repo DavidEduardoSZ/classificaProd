@@ -15,28 +15,23 @@
 
 <?php
  
-function classificaProduto($quantidade, $validade, $temperatura) {
+function classificaProduto($quantidade, $validade, $temperatura) 
+
+{
  
     if ($quantidade <= 0 || $temperatura < -30 || $temperatura > 40) {
         return "erro";
     }
- 
-   
     if ($validade <= 0 || $temperatura > 10) {
         return "DESCARTE";
     }
- 
-   
     if ($validade >= 1 && $validade <= 3 && $temperatura <= 10) {
         return "PROMOCAO";
     }
- 
-   
     if ($validade > 3 && $temperatura <= 10) {
         return "PRATELEIRA";
     }
- 
-   
+
     return "erro";
 }
  
