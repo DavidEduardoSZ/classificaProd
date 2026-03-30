@@ -16,7 +16,6 @@
 <?php
  
 function classificaProduto($quantidade, $validade, $temperatura) 
-
 {
  
     if ($quantidade <= 0 || $temperatura < -30 || $temperatura > 40) {
